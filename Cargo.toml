@@ -1,0 +1,20 @@
+[package]
+name = "axum-livereload"
+version = "0.1.0"
+edition = "2024"
+description = "Reload the browser when an axum server restarts."
+repository = "https://github.com/daaku/axum-livereload"
+license = "MIT"
+readme = "readme.md"
+keywords = ["axum", "livereload", "reload", "sse", "development"]
+categories = ["web-programming::http-server", "development-tools"]
+
+[dependencies]
+axum = { version = "0.8", default-features = false }
+futures-util = { version = "0.3", default-features = false }
+tokio = { version = "1", features = ["sync"] }
+
+[dev-dependencies]
+axum = "0.8"
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "signal", "time"] }
+tower = { version = "0.5", features = ["util"] }
