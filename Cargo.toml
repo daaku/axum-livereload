@@ -1,6 +1,6 @@
 [package]
 name = "axum-livereload"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 description = "Reload the browser when an axum server restarts."
 repository = "https://github.com/daaku/axum-livereload"
